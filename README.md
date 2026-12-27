@@ -27,14 +27,15 @@
 
 ## Features
 
-- **Stores:** sign in to Steam, Epic and GOG, download your Windows games and start them. Or add any Windows game or `.exe` yourself.
+- **Stores:** sign in to Steam, Epic and GOG, download your Windows games and start them, Steam games also without the Steam window. Or add any Windows game or `.exe` yourself.
 - **In-game menu:** FPS limit, display, controls and performance in a small panel beside the game.
 - **Controls:** touch layouts that you can edit, import and export, and up to four controllers.
-- **Performance overlay:** FPS with a graph, CPU, RAM, GPU load and battery temperature.
+- **Performance overlay:** FPS with a graph, CPU, RAM, swap, GPU load and battery temperature.
 - **Frame generation (experimental):** 2x to 4x as many pictures, off by default. It needs Vulkan 1.3 in the phone's own driver.
 - **Game requirements:** installs .NET (Wine Mono), OpenAL, PhysX, Visual C++ and DirectX files from their makers.
 - **Component versions:** choose DXVK, vkd3d-proton, FEX, Box64 and Proton for all games or for one.
 - **Built-in tests:** 3D scenes for Direct3D 8 to 12.
+- **15 languages:** English and 14 machine translations.
 
 ## Graphics
 
@@ -46,7 +47,7 @@
 
 ## Tested GPUs
 
-Version 1.4.0 has driver [Mesa PanVK 27.0.0](https://github.com/zenithblue-oss/panvk-kbase-android/releases/tag/panvk-kbase-v27.0.0) built in. The built-in tests ran on these GPUs, most of them with test builds of 1.4.0:
+Version 1.4.1 has driver [Mesa PanVK 27.0.0](https://github.com/zenithblue-oss/panvk-kbase-android/releases/tag/panvk-kbase-v27.0.0) built in, the same as 1.4.0. The built-in tests ran on these GPUs, most of them with test builds of 1.4.0:
 
 | Mali generation | GPU |
 |---|---|
