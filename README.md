@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/panplay-logo-512.png" width="128" alt="PanPlay logo"></p>
 
+<p align="center"><a href="https://ko-fi.com/zenithblue"><img src="https://img.shields.io/badge/Ko--fi-Support%20this%20project-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support this project on Ko-fi"></a></p>
+
 # PanPlay
 
 Windows game launcher for Android: Wine (Proton arm64ec) + FEX + DXVK + a built-in X server, with the
