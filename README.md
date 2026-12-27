@@ -52,12 +52,13 @@ Version 1.4.0 has driver [Mesa PanVK 27.0.0](https://github.com/zenithblue-oss/p
 |---|---|
 | v7 | Mali-G52 |
 | v9 | Mali-G57 |
+| v10 | Mali-G610, [tested by a user](https://github.com/zenithblue-oss/panvk-kbase-android/issues/84) |
 | v11 | Mali-G615 |
 | v12 | Immortalis-G720 |
 | v13 | Immortalis-G925 |
 | v14 | Mali-G1-Ultra |
 
-The driver also supports v6 and v10, but this version is not tested there. Details are in the [test results](https://github.com/zenithblue-oss/panvk-kbase-android/blob/main/docs/releases/panplay-1.4.0-details.md#tested).
+The driver also supports v6, but this version is not tested there. Details are in the [test results](https://github.com/zenithblue-oss/panvk-kbase-android/blob/main/docs/releases/panplay-1.4.0-details.md#tested).
 
 ## Install
 
